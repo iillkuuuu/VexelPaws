@@ -1,4 +1,4 @@
-# 🐱 Desktop Cats v3.0
+# 🐱 VexelPaws v3.0
 
 Лёгкие и интерактивные пиксельные котики для рабочего стола Windows. Проект написан на чистом **C++17** с использованием нативного **WinAPI (GDI, DWM, WinINet, WASAPI)** без сторонних библиотек и зависимостей.
 
@@ -61,6 +61,6 @@
 ---
 
 ## 🚀 Быстрый старт
-1. Скачайте **`DesktopCats.exe`** (или `main.exe`) из раздела [Releases](https://github.com/iillkuuuu/Desktop_Cats/releases/tag/v3.0).
+1. Скачайте **`VexelPaws.exe`** (или `main.exe`) из раздела [Releases](https://github.com/iillkuuuu/Desktop_Cats/releases/tag/v3.0).
 2. Поместите файл в отдельную папку и запустите (рядом создастся `config.txt`).
 3. Нажмите **ЛКМ** по иконке в трее для настройки параметров.
