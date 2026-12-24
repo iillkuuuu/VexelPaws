@@ -1,6 +1,6 @@
 #pragma once
 #define APP_NAME_LIT "VexelPaws"
-#define APP_VERSION_LIT "3.0"
+#define APP_VERSION_LIT "4.0"
 #define APP_CONFIG_FILE_LIT "config.txt"
 namespace AppMeta {
 inline constexpr const char *Name = APP_NAME_LIT;
